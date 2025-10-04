@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    <title>Jeremy Mora - Desarrollador Full Stack | Portfolio Profesional</title>
+    
+    <!-- Meta description optimizada para SEO, incluye palabras clave importantes -->
+    <meta name="description" content="Jeremy Mora, desarrollador Full Stack en Costa Rica especializado en bases de datos, diseño web, optimización de sistemas y desarrollo profesional. ¡Visita mi portafolio para conocer mis proyectos y habilidades!" />
+    
+    <!-- Palabras clave para SEO -->
+    <meta name="keywords" content="Desarrollador Full Stack, Portfolio, Costa Rica, Bases de Datos, Diseño Web, Optimización de Sistemas, Jeremy Mora" />
+    
+    <meta name="author" content="Jeremy Mora" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Idioma -->
+    <meta http-equiv="Content-Language" content="es" />
+    
+    <!-- Google Site Verification -->
+    <meta name="google-site-verification" content="Rvr9ywhTxusq5m0WFMveeK9eRorR3HfAqGN5JjaawRI" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://portfolio.jeremymora.dev.br/" />
+    <meta property="og:title" content="Jeremy Mora - Desarrollador Full Stack | Portfolio Profesional" />
+    <meta property="og:description" content="Portfolio profesional de Jeremy Mora, desarrollador Full Stack en Costa Rica con experiencia en proyectos web y bases de datos." />
+    <meta property="og:image" content="https://jeremy-mora.com/assets/Jeremy--Mora.jpg" />
+    <meta property="og:image:alt" content="Foto de Jeremy Mora" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://portfolio.jeremymora.dev.br/" />
+    <meta name="twitter:title" content="Jeremy Mora - Portfolio" />
+    <meta name="twitter:description" content="Portafolio de Jeremy Mora, desarrollador Full Stack." />
+    <meta name="twitter:image" content="https://portfolio.jeremymora.dev/assets/CapaPortfolio.jpg" />
+    
+    <!-- Favicon y iconos para dispositivos -->
+    <link rel="shortcut icon" href="./assets/White Black Modern M Letter Digital Design Company Logo (1).png" type="image/x-icon" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta name="theme-color" content="#000000" />
+    
+    <!-- Sitemap y canonical -->
+    <link rel="sitemap" type="application/xml" href="./sitemap.xml" />
+    <link rel="canonical" href="https://portfolio.jeremymora.dev.br/" />
+    
+    <!-- Preconnect para Google Fonts, con seguridad -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet" />
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- AOS CSS (animaciones scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    
+    <!-- Tus estilos personalizados -->
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./navigation.css" />
+    
+    <!-- FontAwesome -->
+    <script src="https://kit.fontawesome.com/40e1b7901b.js" crossorigin="anonymous" defer></script>
+</head>
+<body>
+
+    <div id="particles-js">
+    </div>
+
+    <nav id="navbar">
+        <div class="nav-content">
+            <ul>
+                <li><a onclick="closeMenu()" href="#home">Home</a></li>
+                <li><a onclick="closeMenu()" href="#projects">Proyectos</a></li>
+                <li><a onclick="closeMenu()" href="#competencias">Habilidades</a></li>
+                <li><a onclick="closeMenu()" href="#sobre">Sobre</a></li>
+            </ul>
+
+            <div class="social-links">
+                                
+                <a data-aos="fade-up"
+                data-aos-anchor-placement="top-bottom" class="in" target="_blank" href="https://www.linkedin.com/in/gustavognzg/">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" height="40" width="40"><path stroke="#fff" stroke-linejoin="round" d="M1.5 3.5a2 2 0 1 0 4 0 2 2 0 1 0 -4 0" stroke-width="1"></path><path stroke="#fff" stroke-linejoin="round" d="M1.5 22.5v-14h4v14h-4Z" clip-rule="evenodd" stroke-width="1"></path><path stroke="#fff" stroke-linejoin="round" d="M8 8.5v14h4v-6.908c0 -1.092 1 -3.092 3.895 -3.092 1.643 0 2.605 0.845 2.605 2.5v7.5h4V15c0 -1.309 -0.312 -2.937 -1.394 -4.277 -1.144 -1.417 -2.913 -2.223 -5.21 -2.223 -1.513 0 -2.835 0.615 -3.896 1.366V8.5H8Z" clip-rule="evenodd" stroke-width="1"></path></svg>
+                </a>
+
+                <a data-aos="fade-up"
+                data-aos-anchor-placement="top-bottom"  class="git" target="_blank" href="https://github.com/gonzagaa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" height="40" width="40"><path stroke="#fff" stroke-linecap="round" stroke-linejoin="round" d="M11.996 1.771a10.486 10.486 0 0 0 -3.314 20.438c0.523 0.092 0.69 -0.216 0.69 -0.493 0 -0.25 0.005 -0.945 0 -1.824 -2.919 0.633 -3.522 -1.381 -3.522 -1.381a2.775 2.775 0 0 0 -1.163 -1.534c-0.952 -0.65 0.071 -0.638 0.071 -0.638a2.201 2.201 0 0 1 1.607 1.08 2.232 2.232 0 0 0 3.05 0.871c0.05 -0.53 0.285 -1.025 0.666 -1.397 -2.328 -0.266 -4.776 -1.165 -4.776 -5.184a4.055 4.055 0 0 1 1.08 -2.815 3.762 3.762 0 0 1 0.103 -2.774s0.882 -0.282 2.883 1.076a9.924 9.924 0 0 1 5.252 0c2.007 -1.357 2.881 -1.076 2.881 -1.076 0.387 0.878 0.424 1.87 0.104 2.774a4.05 4.05 0 0 1 1.079 2.816c0 4.03 -2.452 4.916 -4.789 5.174a2.487 2.487 0 0 1 0.718 1.933v2.904c0 0.28 0.17 0.59 0.702 0.488a10.487 10.487 0 0 0 -3.322 -20.438v0Z" stroke-width="1"></path></svg>
+                </a>
+
+                <a data-aos="fade-up"
+                data-aos-anchor-placement="top-bottom"  class="ig" target="_blank" href="https://www.instagram.com/gonzxgx/">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" height="40" width="40"><path stroke="#fff" stroke-linejoin="round" d="M18 6.5a0.5 0.5 0 0 1 0 -1" stroke-width="1"></path><path stroke="#fff" stroke-linejoin="round" d="M18 6.5a0.5 0.5 0 0 0 0 -1" stroke-width="1"></path><path stroke="#fff" stroke-linejoin="round" d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0 -10 0" stroke-width="1"></path><path stroke="#fff" d="M16.5 1.5h-9a6 6 0 0 0 -6 6v9a6 6 0 0 0 6 6h9a6 6 0 0 0 6 -6v-9a6 6 0 0 0 -6 -6Z" stroke-width="1"></path></svg>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="hamburger">
+            <span class="um"></span>
+            <span class="dois"></span>
+        </div>
+    </nav>
+
+    <header id="home">
+
+        <div class="wrapper-home">
+            <div class="banner">
+                <video autoplay muted loop>
+                    <source src="./assets/bg video.mp4" type="video/mp4">
+                </video>
+
+                <div class="content">
+                    <div class="text">
+                        <div data-aos="fade-down-right" class="paragraphy">
+                            <p>Hola! Yo soy</p>
+                        </div>
+
+                            <h1 data-aos="fade-up"
+                            data-aos-anchor-placement="bottom-bottom">Jeremy Mora</h1>
+
+                        <div class="social-links">
+                                
+                                    <a data-aos="fade-up"
+                                    data-aos-anchor-placement="top-bottom" class="in" target="_blank" href="https://www.linkedin.com/in/jeremy-mora-84b9882b7/">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" height="20" width="20"><path stroke="#fff" stroke-linejoin="round" d="M1.5 3.5a2 2 0 1 0 4 0 2 2 0 1 0 -4 0" stroke-width="1"></path><path stroke="#fff" stroke-linejoin="round" d="M1.5 22.5v-14h4v14h-4Z" clip-rule="evenodd" stroke-width="1"></path><path stroke="#fff" stroke-linejoin="round" d="M8 8.5v14h4v-6.908c0 -1.092 1 -3.092 3.895 -3.092 1.643 0 2.605 0.845 2.605 2.5v7.5h4V15c0 -1.309 -0.312 -2.937 -1.394 -4.277 -1.144 -1.417 -2.913 -2.223 -5.21 -2.223 -1.513 0 -2.835 0.615 -3.896 1.366V8.5H8Z" clip-rule="evenodd" stroke-width="1"></path></svg>
+                                    </a>
+
+                                    <a data-aos="fade-up"
+                                    data-aos-anchor-placement="top-bottom"  class="git" target="_blank" href="https://github.com/gonzagaa">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" height="24" width="24"><path stroke="#fff" stroke-linecap="round" stroke-linejoin="round" d="M11.996 1.771a10.486 10.486 0 0 0 -3.314 20.438c0.523 0.092 0.69 -0.216 0.69 -0.493 0 -0.25 0.005 -0.945 0 -1.824 -2.919 0.633 -3.522 -1.381 -3.522 -1.381a2.775 2.775 0 0 0 -1.163 -1.534c-0.952 -0.65 0.071 -0.638 0.071 -0.638a2.201 2.201 0 0 1 1.607 1.08 2.232 2.232 0 0 0 3.05 0.871c0.05 -0.53 0.285 -1.025 0.666 -1.397 -2.328 -0.266 -4.776 -1.165 -4.776 -5.184a4.055 4.055 0 0 1 1.08 -2.815 3.762 3.762 0 0 1 0.103 -2.774s0.882 -0.282 2.883 1.076a9.924 9.924 0 0 1 5.252 0c2.007 -1.357 2.881 -1.076 2.881 -1.076 0.387 0.878 0.424 1.87 0.104 2.774a4.05 4.05 0 0 1 1.079 2.816c0 4.03 -2.452 4.916 -4.789 5.174a2.487 2.487 0 0 1 0.718 1.933v2.904c0 0.28 0.17 0.59 0.702 0.488a10.487 10.487 0 0 0 -3.322 -20.438v0Z" stroke-width="1"></path></svg>
+                                    </a>
+
+                                    <a data-aos="fade-up"
+                                    data-aos-anchor-placement="top-bottom"  class="ig" target="_blank" href="https://www.instagram.com/gonzxgx/">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" height="24" width="24"><path stroke="#fff" stroke-linejoin="round" d="M18 6.5a0.5 0.5 0 0 1 0 -1" stroke-width="1"></path><path stroke="#fff" stroke-linejoin="round" d="M18 6.5a0.5 0.5 0 0 0 0 -1" stroke-width="1"></path><path stroke="#fff" stroke-linejoin="round" d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0 -10 0" stroke-width="1"></path><path stroke="#fff" d="M16.5 1.5h-9a6 6 0 0 0 -6 6v9a6 6 0 0 0 6 6h9a6 6 0 0 0 6 -6v-9a6 6 0 0 0 -6 -6Z" stroke-width="1"></path></svg>
+                                    </a>
+  
+                        </div>
+                    </div>
+                    
+                    <a class="arrow" href="#projects">
+                        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" fill="#fff" viewBox="0 0 256 256"><path d="M213.66,122.34a8,8,0,0,1,0,11.32l-80,80a8,8,0,0,1-11.32,0l-80-80a8,8,0,0,1,11.32-11.32L128,196.69l74.34-74.35A8,8,0,0,1,213.66,122.34Zm-91.32,11.32a8,8,0,0,0,11.32,0l80-80a8,8,0,0,0-11.32-11.32L128,116.69,53.66,42.34A8,8,0,0,0,42.34,53.66Z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+
+    </header>
+
+ <section id="projects">
+        <div class="wrapper">
+            <header>
+                <h2 data-aos="fade-up"
+                data-aos-anchor-placement="bottom-bottom">Bienvenido A Mi Portafolio</h2>
+                <p data-aos="fade-up"
+                data-aos-anchor-placement="bottom-bottom">Clique cada imagen para observar el proyecto</p>
+            </header>
+
+            <div class="cards">
+                <div data-aos="fade-up-right" class="card left">
+                    <div class="image">
+                        <a target="_blank" href="https://patitasocci.com/">
+                            <img style="margin-left: 8px;" src="./assets/Mockups/mokup-PatitasOcci.png" alt="mockup sito patitas occi">
+                        </a>
+                    </div>
+                
+                <div class="text">
+                    <h3>Patitas Occi</h3>
+                    <p>Sitio Adopción de Masscotas</p>
+                </div>
+
+                <div class="technologies">
+                    <ion-icon name="logo-javascript"></ion-icon>
+                    <ion-icon name="logo-html5"></ion-icon>
+                    <ion-icon name="logo-css3"></ion-icon>
+                    <ion-icon name="logo-php"></ion-icon>
+                </div>
+                </div>
+
+                                <div data-aos="fade-up-right" class="card left">
+                    <div class="image">
+                        <a target="_blank" href="https://deluxe-dasik-cfca9a.netlify.app/">
+                            <img style="margin-left: 8px;" src="./assets/Mockups/mokup-ContadorCaloriass.png" alt="mockup Contador Calorias">
+                        </a>
+                    </div>
+                
+                <div class="text">
+                    <h3>Contador de Calorias</h3>
+                    <p>Web para un contador de calorías</p>
+                </div>
+
+                <div class="technologies">
+                    <ion-icon name="logo-javascript"></ion-icon>
+                    <ion-icon name="logo-html5"></ion-icon>
+                    <ion-icon name="logo-react"></ion-icon>
+                    <ion-icon name="logo-css3"></ion-icon>
+                    <i class="fab fa-php"></i>
+                    <i class="fas fa-database"></i>
+
+                </div>
+                </div>
+            
+
+                                <div data-aos="fade-up-right" class="card left">
+                    <div class="image">
+                        <a target="_blank" href="https://stunning-pudding-8d77c7.netlify.app/">
+                            <img style="margin-left: 8px;" src="./assets/Mockups/mokup-kohona.png" alt="mockup Landing Page Proposta comercial">
+                        </a>
+                    </div>
+                
+                <div class="text">
+                    <h3>Kohona</h3>
+                    <p>Landing Page para una mueblería</p>
+                </div>
+
+                <div class="technologies">
+                    <ion-icon name="logo-javascript"></ion-icon>
+                    <ion-icon name="logo-html5"></ion-icon>
+                    <ion-icon name="logo-css3"></ion-icon>
+                    <i class="fab fa-php"></i>
+                    <i class="fas fa-database"></i>
+
+                </div>
+                </div>
+
+                <div data-aos="fade-up-right" class="card left">
+                    <div class="image">
+                        <a target="_blank" href="https://boisterous-gingersnap-4509e9.netlify.app/">
+                            <img style="margin-left: 8px;" src="./assets/Mockups/mokup-GuitarLa.png" alt="mockup Landing Page Proposta comercial">
+                        </a>
+                    </div>
+                
+                <div class="text">
+                    <h3>GuitarLa</h3>
+                    <p>Landing Page para una tienda de guitarras</p>
+                </div>
+
+                <div class="technologies">
+                    <ion-icon name="logo-javascript"></ion-icon>
+                    <ion-icon name="logo-html5"></ion-icon>
+                    <ion-icon name="logo-react"></ion-icon>
+                    <ion-icon name="logo-css3"></ion-icon>
+                    <i class="fab fa-php"></i>
+                    <i class="fas fa-database"></i>
+
+                </div>
+                </div>
+
+                                                <div data-aos="fade-up-right" class="card left">
+                    <div class="image">
+                        <a target="_blank" href="https://magical-cupcake-a4b8df.netlify.app/">
+                            <img style="margin-left: 8px;" src="./assets/Mockups/Mokup-PlanificadorGastos.png" alt="mockup Landing Page Proposta comercial">
+                        </a>
+                    </div>
+                
+                <div class="text">
+                    <h3>Planificador De Gastos</h3>
+                    <p>Manten tus gastos con un control del 100%</p>
+                </div>
+
+                <div class="technologies">
+                    <ion-icon name="logo-javascript"></ion-icon>
+                    <ion-icon name="logo-html5"></ion-icon>
+                    <ion-icon name="logo-react"></ion-icon>
+                    <ion-icon name="logo-css3"></ion-icon>
+                    <i class="fab fa-php"></i>
+                    <i class="fas fa-database"></i>
+
+                </div>
+                </div>
+
+
+
+        </div>
+
+
+        <img class="textoPortfolio" src="./assets/PORTFOLIO TEXT.png" alt="">
+        <img class="looper um" src="./assets/LooperGroup.png" alt="">
+        <img class="looper dois" src="./assets/LooperGroup.png" alt="">
+        <img class="looper tres" src="./assets/LooperGroup.png" alt="">
+    </section>
+
+    <section id="competencias">
+        <div class="wrapper">
+            <header>
+                <h2 data-aos="fade-up"
+                data-aos-anchor-placement="bottom-bottom">Habilidades</h2>
+            </header>
+
+            <div data-aos="fade-up" class="swiper mySwiper">
+                <div class="swiper-wrapper cards">
+
+<div class="swiper-slide card">
+  <ion-icon name="logo-javascript"></ion-icon>
+  <span>JavaScript</span>
+  <p>La mayor parte de mi experiencia con JavaScript ha sido a través del curso de RocketSeat, en él pude enfrentar diversos desafíos que me permitieron completar proyectos complejos y actualmente tengo un nivel intermedio en este lenguaje.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="logo-html5"></ion-icon>
+  <span>HTML</span>
+  <p>Hoy puedo considerar que tengo un nivel avanzado en HTML. La mayor parte de la experiencia que adquirí fue mediante estudios autodidactas, desarrollando aplicaciones que en ese momento me parecían extremadamente complejas.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="logo-css3"></ion-icon>
+  <span>CSS</span>
+  <p>Mi trayectoria con CSS es similar a la de HTML, ya que al inicio de mis estudios en programación me dediqué completamente a aprender estas dos habilidades. Actualmente, mi nivel en CSS es avanzado.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="logo-react"></ion-icon>
+  <span>ReactJS</span>
+  <p>Después de sentir la necesidad de mayor eficiencia en el desarrollo de aplicaciones web y de crear aplicaciones con alto rendimiento, comencé mis estudios en ReactJS. Hoy puedo notar claras diferencias respecto a usar JavaScript puro.</p>
+</div>
+
+                  
+                  <div class="swiper-slide card">
+  <ion-icon name="server-outline"></ion-icon>
+  <span>SQL</span>
+  <p>Tengo experiencia con bases de datos relacionales como MySQL y PostgreSQL. Sé diseñar modelos de datos, realizar consultas complejas y optimizar el rendimiento de la base de datos.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="logo-nodejs"></ion-icon>
+  <span>Node.js</span>
+  <p>Utilizo Node.js para crear APIs eficientes y escalables. Manejo Express, rutas, middlewares, controladores y conexiones con bases de datos.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="cube-outline"></ion-icon>
+  <span>Docker</span>
+  <p>Conozco los fundamentos de Docker para contenerizar aplicaciones, facilitando su despliegue y garantizando entornos consistentes entre desarrollo y producción.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="cloud-upload-outline"></ion-icon>
+  <span>Git & GitHub</span>
+  <p>Manejo Git para control de versiones y GitHub para colaboración, ramas, pull requests y gestión de proyectos con buenas prácticas de trabajo en equipo.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="cloud-outline"></ion-icon>
+  <span>REST APIs</span>
+  <p>Tengo experiencia desarrollando y consumiendo APIs RESTful, aplicando buenas prácticas en el diseño de endpoints, manejo de respuestas y documentación.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="lock-closed-outline"></ion-icon>
+  <span>Autenticación</span>
+  <p>Implemento sistemas de autenticación y autorización seguros utilizando JWT, manejo de sesiones y protección de rutas en el backend.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="construct-outline"></ion-icon>
+  <span>Linux y Terminal</span>
+  <p>Utilizo comandos básicos de Linux y terminal para navegar, automatizar tareas, configurar entornos de desarrollo y desplegar proyectos en servidores.</p>
+</div>
+
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+
+        </div>
+    </section>
+
+    <section id="competenciasDesktop">
+        <div class="wrapper">
+            <div class="content">
+                <header>
+                    <h2 data-aos="fade-up"
+                    data-aos-anchor-placement="bottom-bottom">Habilidades</h2>
+                </header>
+
+                <div class="cards">
+                    <div data-aos="fade-right"
+                    data-aos-offset="450"
+                    data-aos-easing="ease-in-sine" class="card one">
+                        <ion-icon name="logo-javascript"></ion-icon>
+                        <span>JavaScript</span>
+                        <p>Conozco los fundamentos de JavaScript, incluyendo la manipulación del DOM, eventos, y conceptos básicos de programación. Aunque estoy en proceso de aprendizaje, puedo implementar funciones interactivas en páginas web.</p>
+                    </div>
+
+                    <div data-aos="fade-right"
+                    data-aos-offset="300"
+                    data-aos-easing="ease-in-sine" class="card two">
+                        <ion-icon name="logo-html5"></ion-icon>
+                        <span>HTML</span>
+                        <p>Tengo un conocimiento sólido en HTML, capaz de estructurar documentos web de manera semántica y accesible. Manejo bien las etiquetas, atributos y buenas prácticas para asegurar una base sólida en cualquier proyecto.</p>
+                      </div>
+    
+                      <div data-aos="fade-right"
+                      data-aos-offset="150"
+                      data-aos-easing="ease-in-sine" class="card three">
+                        <ion-icon name="logo-css3"></ion-icon>
+                        <span>CSS</span>
+                        <p> Poseo un dominio fuerte en CSS, incluyendo técnicas avanzadas como flexbox, grid y animaciones. Puedo diseñar interfaces responsivas y atractivas, adaptando el diseño a diferentes dispositivos y resoluciones.</p>
+                      </div>
+
+
+
+
+                      <div data-aos="fade-right"
+                      data-aos-offset="50"
+                      data-aos-easing="ease-in-sine" class="card for">
+                        <ion-icon name="logo-react"></ion-icon>
+                        <span>React</span>
+                        <p> Estoy comenzando a explorar React, enfocándome en la creación de componentes reutilizables y la gestión del estado. Aunque mi experiencia es limitada, estoy aprendiendo rápidamente y aplicando estos conocimientos en pequeños proyectos.</p>
+                      </div>
+                      <div class="swiper-slide card">
+  <ion-icon name="logo-nodejs"></ion-icon>
+  <span>Node.js</span>
+  <p>Utilizo Node.js para crear APIs eficientes y escalables. Manejo Express, rutas, middlewares, controladores y conexiones con bases de datos.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="cube-outline"></ion-icon>
+  <span>Docker</span>
+  <p>Conozco los fundamentos de Docker para contenerizar aplicaciones, facilitando su despliegue y garantizando entornos consistentes entre desarrollo y producción.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="cloud-upload-outline"></ion-icon>
+  <span>Git & GitHub</span>
+  <p>Manejo Git para control de versiones y GitHub para colaboración, ramas, pull requests y gestión de proyectos con buenas prácticas de trabajo en equipo.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="cloud-outline"></ion-icon>
+  <span>REST APIs</span>
+  <p>Tengo experiencia desarrollando y consumiendo APIs RESTful, aplicando buenas prácticas en el diseño de endpoints, manejo de respuestas y documentación.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="lock-closed-outline"></ion-icon>
+  <span>Autenticación</span>
+  <p>Implemento sistemas de autenticación y autorización seguros utilizando JWT, manejo de sesiones y protección de rutas en el backend.</p>
+</div>
+
+<div class="swiper-slide card">
+  <ion-icon name="construct-outline"></ion-icon>
+  <span>Linux y Terminal</span>
+  <p>Utilizo comandos básicos de Linux y terminal para navegar, automatizar tareas, configurar entornos de desarrollo y desplegar proyectos en servidores.</p>
+</div>
+    
+                </div>
+            </div>
+        </div>
+
+        <img class="textoHabilidades" src="./assets/HABILIDADES.png" alt="">
+    </section>
+
+
+
+    <section id="sobre">
+        <div class="wrapper">
+            <div data-aos="fade-up-right" class="image">
+                <img src="./assets/Jeremy--Mora.jpg" alt="Foto de Jeremy Mora">
+            </div>
+            <div class="content">
+                <header>
+                    <h2 data-aos="fade-up"
+                    data-aos-anchor-placement="bottom-bottom">Sobre mi.</h2>
+                </header>
+
+                <div class="text">
+                    <p data-aos="fade-up"
+                    data-aos-anchor-placement="bottom-bottom"><span>Desarrolador Web, fascinado por códigos.</span> </p>
+
+                    <ul>
+                        <li data-aos="fade-up-left">📍 Costa Rica</li>
+                        <li data-aos="fade-up-left">📚 Estudiante del CTP Calle Zamora</li>
+                        <li data-aos="fade-up-left">💻 Desarrollador <span>Software - 👨💻Junior</span></li>
+                        <li data-aos="fade-up-left">💻 morajere777@gmail.com</li>
+                    </ul>
+
+<div data-aos="fade-up-left" class="button-group">
+    <a href="assets/Curriculum Jeremy Mora.pdf" target="_blank">
+        <button>Mi CV <ion-icon name="enter-outline"></ion-icon></button>
+    </a>
+    <a href="assets/Curriculum Jeremy Mora.pdf" download>
+        <button> Descargar CV <ion-icon name="download-outline"></ion-icon></button>
+    </a>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a id="buttonHome" class="show" target="_blank" href="">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 15.75 7.5-7.5 7.5 7.5" />
+          </svg>
+    </a>
+
+    <script src="particles.min.js"></script>
+    <script>
+        particlesJS(
+            {
+                "particles": {
+                    "number": {
+                    "value": 80,
+                    "density": {
+                        "enable": true,
+                        "value_area": 800
+                    }
+                    },
+                    "color": {
+                    "value": "#0053a5"
+                    },
+                    "shape": {
+                    "type": "circle",
+                    "stroke": {
+                        "width": 0,
+                        "color": "#000000"
+                    },
+                    "polygon": {
+                        "nb_sides": 5
+                    },
+                    "image": {
+                        "src": "img/github.svg",
+                        "width": 100,
+                        "height": 100
+                    }
+                    },
+                    "opacity": {
+                    "value": 0.2,
+                    "random": false,
+                    "anim": {
+                        "enable": false,
+                        "speed": 1,
+                        "opacity_min": 0.1,
+                        "sync": false
+                    }
+                    },
+                    "size": {
+                    "value": 3,
+                    "random": true,
+                    "anim": {
+                        "enable": true,
+                        "speed": 0,
+                        "size_min": 0,
+                        "sync": false
+                    }
+                    },
+                    "line_linked": {
+                    "enable": true,
+                    "distance": 150,
+                    "color": "#aeafff",
+                    "opacity": 0.4,
+                    "width": 1
+                    },
+                    "move": {
+                    "enable": true,
+                    "speed": 1.5735393620871414,
+                    "direction": "none",
+                    "random": false,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false,
+                    "attract": {
+                        "enable": false,
+                        "rotateX": 600,
+                        "rotateY": 1200
+                    }
+                    }
+                },
+                "interactivity": {
+                    "detect_on": "canvas",
+                    "events": {
+                    "onhover": {
+                        "enable": true,
+                        "mode": "repulse"
+                    },
+                    "onclick": {
+                        "enable": true,
+                        "mode": "push"
+                    },
+                    "resize": true
+                    },
+                    "modes": {
+                    "grab": {
+                        "distance": 400,
+                        "line_linked": {
+                        "opacity": 1
+                        }
+                    },
+                    "bubble": {
+                        "distance": 400,
+                        "size": 40,
+                        "duration": 2,
+                        "opacity": 8,
+                        "speed": 3
+                    },
+                    "repulse": {
+                        "distance": 200,
+                        "duration": 0.4
+                    },
+                    "push": {
+                        "particles_nb": 4
+                    },
+                    "remove": {
+                        "particles_nb": 2
+                    }
+                    }
+                },
+                "retina_detect": true
+                }
+        )
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init(
+            {
+                duration: 1200,
+            }
+        );
+    </script>
+    <script type ="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script> 
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./script.js"></script>
+    
+    <script>
+  const swiper = new Swiper(".mySwiper", {
+    slidesPerView: 1,
+    spaceBetween: 20,
+    loop: true,
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    breakpoints: {
+      640: {
+        slidesPerView: 1.2,
+      },
+      768: {
+        slidesPerView: 2,
+      },
+      1024: {
+        slidesPerView: 3,
+      },
+    },
+  });
+</script>
+
+</body>
+</html> 
